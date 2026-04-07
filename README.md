@@ -3,7 +3,7 @@
 
 **Last updated: April 7, 2026**
 
-PrepSkills ("the App") is developed by F. Stuut.
+PrepSkills ("the App") is developed by m. Stuut.
 
 ## Data We Collect
 The App does not collect or share personal data with third parties.
